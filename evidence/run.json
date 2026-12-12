@@ -1,0 +1,36 @@
+{
+  "executed": "2026-12-12",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tests_passed": 11,
+  "runs": [
+    {
+      "command": "python replay.py",
+      "exit_code": 0,
+      "output": "{\n  \"kind\": \"synthetic controller replay and CPU-only microbenchmark\",\n  \"frames\": 360,\n  \"fist_toggles\": 2,\n  \"no_hand_commands\": 0,\n  \"benchmark\": {\n    \"unit\": \"microseconds per update\",\n    \"median\": 1.3803333333333332,\n    \"p95\": 1.4263333333333332,\n    \"samples\": 100,\n    \"updates_per_sample\": 300,\n    \"python\": \"3.12.14\",\n    \"platform\": \"Windows-11-10.0.26300-SP0\"\n  },\n  \"warning\": \"Not webcam recognition accuracy, end-to-end audio latency, or a user study.\",\n  \"sha256\": \"c1afa2fa89dcea4466250f1acdcbe84a33d43b3c4bff744cc20e4f1a4f655b95\"\n}\n"
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "output": "test_bad_geometry (test_controller.ControllerTests.test_bad_geometry) ... ok\ntest_clamp_and_slew (test_controller.ControllerTests.test_clamp_and_slew) ... ok\ntest_dry_run_adapter (test_controller.ControllerTests.test_dry_run_adapter) ... ok\ntest_fist_rotation (test_controller.ControllerTests.test_fist_rotation) ... ok\ntest_hand_loss_does_not_rearm (test_controller.ControllerTests.test_hand_loss_does_not_rearm) ... ok\ntest_held_fist_toggles_once (test_controller.ControllerTests.test_held_fist_toggles_once) ... ok\ntest_invalid_time_and_config (test_controller.ControllerTests.test_invalid_time_and_config) ... ok\ntest_no_hand_no_commands (test_controller.ControllerTests.test_no_hand_no_commands) ... ok\ntest_open_hand_rearms (test_controller.ControllerTests.test_open_hand_rearms) ... ok\ntest_paused_no_commands (test_controller.ControllerTests.test_paused_no_commands) ... ok\ntest_scale_invariance (test_controller.ControllerTests.test_scale_invariance) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.280s\n\nOK\n"
+    },
+    {
+      "command": "python -m compileall -q .",
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "sha256": {
+    "audio.py": "bb7170eb2506b2ce44ec6101fb1c4ff5af682f0f33b282a73150c31962236cfe",
+    "calibrate.py": "0a5e5346e1381c66c0f255d5041a2134445fb2163e2a6310db41a78dbd2f8028",
+    "controller.py": "b1fa23833f7e09fcaf0e418fe63635e226c7597f921e23be8d74bd3f46f03cbe",
+    "gesture_volume.py": "16935ab35746857ab2c6a201175902222c94a45eb73dc85e1c4dde75e818cc5d",
+    "replay.py": "0a8fb8819d83b13fb639d73c436f7c3802414a16c914ff670f62ad0694fd63e0",
+    "evidence/browser-qa.json": "b8a4fac40c91b339866754c632a89f1017038731b582f5436fac68f9d7275f16",
+    "evidence/index.html": "23c76611b963cc1784a52358a3c8da740de95dec6ea2f2c23e03466a0edf71b6",
+    "evidence/replay.csv": "c1afa2fa89dcea4466250f1acdcbe84a33d43b3c4bff744cc20e4f1a4f655b95",
+    "evidence/replay_metrics.json": "e454c49a2b2fdd1c145b1265596acd01457b6032bc7137173f60f8ef8d9e0b33",
+    "tests/test_controller.py": "9412769c9810c7e64f8a158b161c993501c67af6ddc5b726ccaf170bb7965860"
+  },
+  "boundary": "Demonstration and software checks only; no original historical artifacts, user studies, or stakeholder outcomes inferred."
+}

@@ -1,0 +1,38 @@
+{
+  "checked": "2026-12-12",
+  "method": "Playwright with installed Chrome; Browser plugin/skill unavailable; bundled Playwright executable missing",
+  "viewports": [
+    "1440x1050",
+    "390x844"
+  ],
+  "consoleErrors": [],
+  "cases": [
+    {
+      "project": "food-access",
+      "identity": true,
+      "rows": 8,
+      "countyFilter": true,
+      "metricFilter": true,
+      "csvSelection": true,
+      "reset": true,
+      "mobileOverflow": false
+    },
+    {
+      "project": "restaurant-sentiment",
+      "identity": true,
+      "rows": 72,
+      "restaurantFilter": true,
+      "sentimentFilter": true,
+      "search": true,
+      "emptyState": true,
+      "baselineWarning": true,
+      "mobileOverflow": false
+    },
+    {
+      "project": "gesture",
+      "identity": true,
+      "replayLoaded": true,
+      "mobileOverflow": false
+    }
+  ]
+}

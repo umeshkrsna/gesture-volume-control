@@ -1,52 +1,72 @@
-# Gesture-Based Volume Control
+# Gesture Volume Control
 
-A Python interaction prototype that maps webcam hand gestures to system volume using OpenCV and MediaPipe.
+An interaction prototype that maps hand geometry to volume, with a separately testable state machine and a camera-free evidence replay. The December 2026 update replaces frame-count debounce with time-based gestures and a MediaPipe Tasks camera interface.
 
-## Controls
+![Actual browser capture of the synthetic controller replay](evidence/replay-desktop.jpg)
 
-| Input | Behavior in the code |
-| --- | --- |
-| Thumb and index finger distance | Adjusts volume |
-| Closed fist | Toggles a muted state, with a frame-based cooldown |
-| Q key | Exits the program |
+## Try the tested replay first
 
-The app uses hand-landmark detection, distance interpolation, an exponential moving average, and on-screen feedback.
-
-## Run
+Python 3.10+; no packages, camera, model download, or audio access are required:
 
 ```bash
-git clone https://github.com/umeshkrsna/gesture-volume-control.git
-cd gesture-volume-control
-pip install -r requirements.txt
-python gesture_volume.py
+python replay.py
+python -m unittest discover -s tests -v
 ```
 
-On Windows, the volume adapter uses `pycaw` and `comtypes`. The source also contains macOS `osascript` and Linux `amixer` adapters. Their presence in the code is not proof that every platform has been tested.
+Download and open [evidence/index.html](evidence/index.html) to inspect the generated signal and event table. This is a synthetic replay of the real controller, not a recorded webcam session.
 
-The app needs a working webcam and permission to access it. It changes the device's output volume while running.
+## Webcam mode
+
+```bash
+python -m pip install -r requirements.txt
+python gesture_volume.py --model models/hand_landmarker.task
+```
+
+Obtain the Hand Landmarker `.task` asset from the [official MediaPipe guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python) and save it at the chosen path. The model binary is not bundled or downloaded automatically. This interface uses `mediapipe.tasks`, not the removed `mp.solutions` API. The dependency ranges are declared constraints, not a tested lockfile.
+
+The default is **dry-run**: the webcam display reacts, while system audio remains unchanged. To explicitly control audio:
+
+```bash
+python gesture_volume.py --model models/hand_landmarker.task --control-system --log evidence/local-session.csv
+```
+
+Windows uses Pycaw's cached endpoint, macOS uses `osascript`, and Linux uses `pactl` (PulseAudio or compatible PipeWire). Adapter failures surface as errors. Normal exit restores the initial volume and mute state. Camera frames are not saved; an optional log records processing time and state only.
+
+## Interaction design
+
+- Thumb/index pinch distance is normalized by palm width, reducing dependence on camera distance and resolution.
+- The signal uses time-based smoothing, a slew limit, a deadband, and clamping to 0–100%.
+- Hold a fist for 0.3 seconds to toggle mute once. Open the hand for 0.25 seconds to rearm. Continuing to hold a fist cannot retrigger.
+- Hand loss and pause emit no audio commands. Losing tracking does not rearm a held fist.
+- `Space`: pause/resume. `Q`: quit. `C`: print the current pinch/palm ratio for calibration.
+
+The fist detector is a 2D geometric heuristic. It is not a trained gesture classifier and is not validated across occlusion, lighting, or hand poses.
 
 ## Calibration
 
+Read closed-pinch and open-pinch ratios in dry-run mode using `C`, then save them without editing source:
+
 ```bash
-python calibrate.py
+python calibrate.py --min 0.25 --max 2.0
 ```
 
-Follow the on-screen instructions to collect the pinch and spread distances. The utility prints values to copy into the main script; it does not automatically update that script.
+These example values are defaults, not measurements from your hand. `calibration.json` is loaded by the webcam interface; invalid configurations are rejected.
 
-## Source map
+## Evidence
 
-| File | Purpose |
+| Artifact | What it establishes |
 | --- | --- |
-| [gesture_volume.py](gesture_volume.py) | Detection, volume adapters, smoothing, and feedback |
-| [calibrate.py](calibrate.py) | Input-range calibration |
-| [requirements.txt](requirements.txt) | Dependencies |
+| [Controller tests](tests/test_controller.py) | Clamping, slew bounds, held-fist debounce, release, hand loss, pause, scaling, input validation |
+| [Replay CSV](evidence/replay.csv) | 360 deterministic scripted controller steps |
+| [Replay metrics](evidence/replay_metrics.json) | Two toggles; zero commands during hand loss; measured CPU-only update timing |
+| [Replay page](evidence/index.html) | Signal visualization and sampled event table |
+| [Run record](evidence/run.json) | Executed commands, test counts, environment, and artifact hashes |
+| [Browser checks](evidence/browser-qa.json) | Rendered replay and mobile overflow check |
 
-## Performance and evaluation
+The camera/MediaPipe path and live system-audio adapters were not executed in this environment because the required packages/model were unavailable. Do not claim cross-platform hardware validation, recognition accuracy, accessibility benefits, or end-to-end latency from these tests. The timing benchmark measures only controller CPU execution. It excludes camera capture, inference, operating-system audio delivery, and human response.
 
-The source displays FPS and a timing value while running. That timing is not a complete end-to-end input-to-audio latency benchmark.
+## Architecture
 
-The earlier claim of less than 80 ms at 30 FPS has not been substantiated by a reproducible benchmark in this repository. No cross-platform test report or user study is included. The 75% confidence setting is a detector parameter, not measured model accuracy.
+`gesture_volume.py` reads MediaPipe landmarks → `controller.py` normalizes geometry and produces state → `audio.py` applies changes only when explicitly enabled. `replay.py` drives the same controller with scripted inputs. `calibrate.py` persists validated ratios.
 
-## Portfolio focus
-
-This project can be presented as an interaction and computer-vision experiment: translating gestures into a control signal, reducing jitter, providing feedback, and calibrating the input range. A recorded demonstration and a documented test setup would strengthen the evidence.
+Primary API references: [MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/python), [Pycaw](https://andremiras.github.io/pycaw/quickstart.html). This is a December 2026 portfolio extension; no user-study or historical performance evidence was fabricated.

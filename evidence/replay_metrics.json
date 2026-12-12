@@ -1,0 +1,17 @@
+{
+  "kind": "synthetic controller replay and CPU-only microbenchmark",
+  "frames": 360,
+  "fist_toggles": 2,
+  "no_hand_commands": 0,
+  "benchmark": {
+    "unit": "microseconds per update",
+    "median": 1.3803333333333332,
+    "p95": 1.4263333333333332,
+    "samples": 100,
+    "updates_per_sample": 300,
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "warning": "Not webcam recognition accuracy, end-to-end audio latency, or a user study.",
+  "sha256": "c1afa2fa89dcea4466250f1acdcbe84a33d43b3c4bff744cc20e4f1a4f655b95"
+}

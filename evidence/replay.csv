@@ -1,0 +1,361 @@
+frame,time_seconds,phase,volume,muted,emit,event
+0,0.0,low pinch,0.35,False,False,tracking
+1,0.0333,low pinch,0.333333,False,True,tracking
+2,0.0667,low pinch,0.316667,False,True,tracking
+3,0.1,low pinch,0.3,False,True,tracking
+4,0.1333,low pinch,0.283333,False,True,tracking
+5,0.1667,low pinch,0.266667,False,True,tracking
+6,0.2,low pinch,0.25,False,True,tracking
+7,0.2333,low pinch,0.233333,False,True,tracking
+8,0.2667,low pinch,0.216667,False,True,tracking
+9,0.3,low pinch,0.2,False,True,tracking
+10,0.3333,low pinch,0.183333,False,True,tracking
+11,0.3667,low pinch,0.166667,False,True,tracking
+12,0.4,low pinch,0.15,False,True,tracking
+13,0.4333,low pinch,0.133333,False,True,tracking
+14,0.4667,low pinch,0.116667,False,True,tracking
+15,0.5,low pinch,0.1,False,True,tracking
+16,0.5333,low pinch,0.085767,False,True,tracking
+17,0.5667,low pinch,0.07437,False,True,tracking
+18,0.6,low pinch,0.065244,False,False,tracking
+19,0.6333,low pinch,0.057937,False,True,tracking
+20,0.6667,low pinch,0.052085,False,False,tracking
+21,0.7,low pinch,0.0474,False,True,tracking
+22,0.7333,low pinch,0.043648,False,False,tracking
+23,0.7667,low pinch,0.040644,False,False,tracking
+24,0.8,low pinch,0.038238,False,False,tracking
+25,0.8333,low pinch,0.036312,False,True,tracking
+26,0.8667,low pinch,0.03477,False,False,tracking
+27,0.9,low pinch,0.033535,False,False,tracking
+28,0.9333,low pinch,0.032546,False,False,tracking
+29,0.9667,low pinch,0.031754,False,False,tracking
+30,1.0,low pinch,0.03112,False,False,tracking
+31,1.0333,low pinch,0.030612,False,False,tracking
+32,1.0667,low pinch,0.030205,False,False,tracking
+33,1.1,low pinch,0.02988,False,False,tracking
+34,1.1333,low pinch,0.029619,False,False,tracking
+35,1.1667,low pinch,0.02941,False,False,tracking
+36,1.2,low pinch,0.029243,False,False,tracking
+37,1.2333,low pinch,0.029109,False,False,tracking
+38,1.2667,low pinch,0.029002,False,False,tracking
+39,1.3,low pinch,0.028916,False,False,tracking
+40,1.3333,low pinch,0.028848,False,False,tracking
+41,1.3667,low pinch,0.028793,False,False,tracking
+42,1.4,low pinch,0.028748,False,False,tracking
+43,1.4333,low pinch,0.028713,False,False,tracking
+44,1.4667,low pinch,0.028685,False,False,tracking
+45,1.5,low pinch,0.028662,False,False,tracking
+46,1.5333,low pinch,0.028644,False,False,tracking
+47,1.5667,low pinch,0.02863,False,False,tracking
+48,1.6,low pinch,0.028618,False,False,tracking
+49,1.6333,low pinch,0.028609,False,False,tracking
+50,1.6667,low pinch,0.028601,False,False,tracking
+51,1.7,low pinch,0.028595,False,False,tracking
+52,1.7333,low pinch,0.028591,False,False,tracking
+53,1.7667,low pinch,0.028587,False,False,tracking
+54,1.8,low pinch,0.028584,False,False,tracking
+55,1.8333,low pinch,0.028581,False,False,tracking
+56,1.8667,low pinch,0.028579,False,False,tracking
+57,1.9,low pinch,0.028578,False,False,tracking
+58,1.9333,low pinch,0.028576,False,False,tracking
+59,1.9667,low pinch,0.028575,False,False,tracking
+60,2.0,wide pinch,0.045242,False,False,tracking
+61,2.0333,wide pinch,0.061909,False,True,tracking
+62,2.0667,wide pinch,0.078575,False,True,tracking
+63,2.1,wide pinch,0.095242,False,True,tracking
+64,2.1333,wide pinch,0.111909,False,True,tracking
+65,2.1667,wide pinch,0.128575,False,True,tracking
+66,2.2,wide pinch,0.145242,False,True,tracking
+67,2.2333,wide pinch,0.161909,False,True,tracking
+68,2.2667,wide pinch,0.178575,False,True,tracking
+69,2.3,wide pinch,0.195242,False,True,tracking
+70,2.3333,wide pinch,0.211909,False,True,tracking
+71,2.3667,wide pinch,0.228575,False,True,tracking
+72,2.4,wide pinch,0.245242,False,True,tracking
+73,2.4333,wide pinch,0.261909,False,True,tracking
+74,2.4667,wide pinch,0.278575,False,True,tracking
+75,2.5,wide pinch,0.295242,False,True,tracking
+76,2.5333,wide pinch,0.311909,False,True,tracking
+77,2.5667,wide pinch,0.328575,False,True,tracking
+78,2.6,wide pinch,0.345242,False,True,tracking
+79,2.6333,wide pinch,0.361909,False,True,tracking
+80,2.6667,wide pinch,0.378575,False,True,tracking
+81,2.7,wide pinch,0.395242,False,True,tracking
+82,2.7333,wide pinch,0.411909,False,True,tracking
+83,2.7667,wide pinch,0.428575,False,True,tracking
+84,2.8,wide pinch,0.445242,False,True,tracking
+85,2.8333,wide pinch,0.461909,False,True,tracking
+86,2.8667,wide pinch,0.478575,False,True,tracking
+87,2.9,wide pinch,0.495242,False,True,tracking
+88,2.9333,wide pinch,0.511909,False,True,tracking
+89,2.9667,wide pinch,0.528575,False,True,tracking
+90,3.0,wide pinch,0.545242,False,True,tracking
+91,3.0333,wide pinch,0.561909,False,True,tracking
+92,3.0667,wide pinch,0.578575,False,True,tracking
+93,3.1,wide pinch,0.595242,False,True,tracking
+94,3.1333,wide pinch,0.611909,False,True,tracking
+95,3.1667,wide pinch,0.628575,False,True,tracking
+96,3.2,wide pinch,0.645242,False,True,tracking
+97,3.2333,wide pinch,0.661909,False,True,tracking
+98,3.2667,wide pinch,0.678575,False,True,tracking
+99,3.3,wide pinch,0.695242,False,True,tracking
+100,3.3333,wide pinch,0.711909,False,True,tracking
+101,3.3667,wide pinch,0.728575,False,True,tracking
+102,3.4,wide pinch,0.745242,False,True,tracking
+103,3.4333,wide pinch,0.761909,False,True,tracking
+104,3.4667,wide pinch,0.778575,False,True,tracking
+105,3.5,wide pinch,0.795242,False,True,tracking
+106,3.5333,wide pinch,0.811909,False,True,tracking
+107,3.5667,wide pinch,0.826615,False,True,tracking
+108,3.6,wide pinch,0.838392,False,True,tracking
+109,3.6333,wide pinch,0.847821,False,False,tracking
+110,3.6667,wide pinch,0.855372,False,True,tracking
+111,3.7,wide pinch,0.861418,False,False,tracking
+112,3.7333,wide pinch,0.866259,False,True,tracking
+113,3.7667,wide pinch,0.870136,False,False,tracking
+114,3.8,wide pinch,0.87324,False,False,tracking
+115,3.8333,wide pinch,0.875726,False,False,tracking
+116,3.8667,wide pinch,0.877716,False,True,tracking
+117,3.9,wide pinch,0.87931,False,False,tracking
+118,3.9333,wide pinch,0.880586,False,False,tracking
+119,3.9667,wide pinch,0.881608,False,False,tracking
+120,4.0,held fist,0.881608,False,False,tracking
+121,4.0333,held fist,0.881608,False,False,tracking
+122,4.0667,held fist,0.881608,False,False,tracking
+123,4.1,held fist,0.881608,False,False,tracking
+124,4.1333,held fist,0.881608,False,False,tracking
+125,4.1667,held fist,0.881608,False,False,tracking
+126,4.2,held fist,0.881608,False,False,tracking
+127,4.2333,held fist,0.881608,False,False,tracking
+128,4.2667,held fist,0.881608,False,False,tracking
+129,4.3,held fist,0.881608,False,False,tracking
+130,4.3333,held fist,0.881608,True,True,mute-toggle
+131,4.3667,held fist,0.881608,True,False,tracking
+132,4.4,held fist,0.881608,True,False,tracking
+133,4.4333,held fist,0.881608,True,False,tracking
+134,4.4667,held fist,0.881608,True,False,tracking
+135,4.5,held fist,0.881608,True,False,tracking
+136,4.5333,held fist,0.881608,True,False,tracking
+137,4.5667,held fist,0.881608,True,False,tracking
+138,4.6,held fist,0.881608,True,False,tracking
+139,4.6333,held fist,0.881608,True,False,tracking
+140,4.6667,held fist,0.881608,True,False,tracking
+141,4.7,held fist,0.881608,True,False,tracking
+142,4.7333,held fist,0.881608,True,False,tracking
+143,4.7667,held fist,0.881608,True,False,tracking
+144,4.8,held fist,0.881608,True,False,tracking
+145,4.8333,held fist,0.881608,True,False,tracking
+146,4.8667,held fist,0.881608,True,False,tracking
+147,4.9,held fist,0.881608,True,False,tracking
+148,4.9333,held fist,0.881608,True,False,tracking
+149,4.9667,held fist,0.881608,True,False,tracking
+150,5.0,held fist,0.881608,True,False,tracking
+151,5.0333,held fist,0.881608,True,False,tracking
+152,5.0667,held fist,0.881608,True,False,tracking
+153,5.1,held fist,0.881608,True,False,tracking
+154,5.1333,held fist,0.881608,True,False,tracking
+155,5.1667,held fist,0.881608,True,False,tracking
+156,5.2,held fist,0.881608,True,False,tracking
+157,5.2333,held fist,0.881608,True,False,tracking
+158,5.2667,held fist,0.881608,True,False,tracking
+159,5.3,held fist,0.881608,True,False,tracking
+160,5.3333,held fist,0.881608,True,False,tracking
+161,5.3667,held fist,0.881608,True,False,tracking
+162,5.4,held fist,0.881608,True,False,tracking
+163,5.4333,held fist,0.881608,True,False,tracking
+164,5.4667,held fist,0.881608,True,False,tracking
+165,5.5,held fist,0.881608,True,False,tracking
+166,5.5333,held fist,0.881608,True,False,tracking
+167,5.5667,held fist,0.881608,True,False,tracking
+168,5.6,held fist,0.881608,True,False,tracking
+169,5.6333,held fist,0.881608,True,False,tracking
+170,5.6667,held fist,0.881608,True,False,tracking
+171,5.7,held fist,0.881608,True,False,tracking
+172,5.7333,held fist,0.881608,True,False,tracking
+173,5.7667,held fist,0.881608,True,False,tracking
+174,5.8,held fist,0.881608,True,False,tracking
+175,5.8333,held fist,0.881608,True,False,tracking
+176,5.8667,held fist,0.881608,True,False,tracking
+177,5.9,held fist,0.881608,True,False,tracking
+178,5.9333,held fist,0.881608,True,False,tracking
+179,5.9667,held fist,0.881608,True,False,tracking
+180,6.0,hand lost,0.8816078968802405,True,False,no-hand
+181,6.0333,hand lost,0.8816078968802405,True,False,no-hand
+182,6.0667,hand lost,0.8816078968802405,True,False,no-hand
+183,6.1,hand lost,0.8816078968802405,True,False,no-hand
+184,6.1333,hand lost,0.8816078968802405,True,False,no-hand
+185,6.1667,hand lost,0.8816078968802405,True,False,no-hand
+186,6.2,hand lost,0.8816078968802405,True,False,no-hand
+187,6.2333,hand lost,0.8816078968802405,True,False,no-hand
+188,6.2667,hand lost,0.8816078968802405,True,False,no-hand
+189,6.3,hand lost,0.8816078968802405,True,False,no-hand
+190,6.3333,hand lost,0.8816078968802405,True,False,no-hand
+191,6.3667,hand lost,0.8816078968802405,True,False,no-hand
+192,6.4,hand lost,0.8816078968802405,True,False,no-hand
+193,6.4333,hand lost,0.8816078968802405,True,False,no-hand
+194,6.4667,hand lost,0.8816078968802405,True,False,no-hand
+195,6.5,hand lost,0.8816078968802405,True,False,no-hand
+196,6.5333,hand lost,0.8816078968802405,True,False,no-hand
+197,6.5667,hand lost,0.8816078968802405,True,False,no-hand
+198,6.6,hand lost,0.8816078968802405,True,False,no-hand
+199,6.6333,hand lost,0.8816078968802405,True,False,no-hand
+200,6.6667,hand lost,0.8816078968802405,True,False,no-hand
+201,6.7,hand lost,0.8816078968802405,True,False,no-hand
+202,6.7333,hand lost,0.8816078968802405,True,False,no-hand
+203,6.7667,hand lost,0.8816078968802405,True,False,no-hand
+204,6.8,hand lost,0.8816078968802405,True,False,no-hand
+205,6.8333,hand lost,0.8816078968802405,True,False,no-hand
+206,6.8667,hand lost,0.8816078968802405,True,False,no-hand
+207,6.9,hand lost,0.8816078968802405,True,False,no-hand
+208,6.9333,hand lost,0.8816078968802405,True,False,no-hand
+209,6.9667,hand lost,0.8816078968802405,True,False,no-hand
+210,7.0,open / rearm,0.881608,True,False,tracking
+211,7.0333,open / rearm,0.881608,True,False,tracking
+212,7.0667,open / rearm,0.881608,True,False,tracking
+213,7.1,open / rearm,0.881608,True,False,tracking
+214,7.1333,open / rearm,0.881608,True,False,tracking
+215,7.1667,open / rearm,0.881608,True,False,tracking
+216,7.2,open / rearm,0.881608,True,False,tracking
+217,7.2333,open / rearm,0.881608,True,False,tracking
+218,7.2667,open / rearm,0.881608,True,False,tracking
+219,7.3,open / rearm,0.881608,True,False,tracking
+220,7.3333,open / rearm,0.881608,True,False,tracking
+221,7.3667,open / rearm,0.881608,True,False,tracking
+222,7.4,open / rearm,0.881608,True,False,tracking
+223,7.4333,open / rearm,0.881608,True,False,tracking
+224,7.4667,open / rearm,0.881608,True,False,tracking
+225,7.5,open / rearm,0.881608,True,False,tracking
+226,7.5333,open / rearm,0.881608,True,False,tracking
+227,7.5667,open / rearm,0.881608,True,False,tracking
+228,7.6,open / rearm,0.881608,True,False,tracking
+229,7.6333,open / rearm,0.881608,True,False,tracking
+230,7.6667,open / rearm,0.881608,True,False,tracking
+231,7.7,open / rearm,0.881608,True,False,tracking
+232,7.7333,open / rearm,0.881608,True,False,tracking
+233,7.7667,open / rearm,0.881608,True,False,tracking
+234,7.8,open / rearm,0.881608,True,False,tracking
+235,7.8333,open / rearm,0.881608,True,False,tracking
+236,7.8667,open / rearm,0.881608,True,False,tracking
+237,7.9,open / rearm,0.881608,True,False,tracking
+238,7.9333,open / rearm,0.881608,True,False,tracking
+239,7.9667,open / rearm,0.881608,True,False,tracking
+240,8.0,held fist again,0.881608,True,False,tracking
+241,8.0333,held fist again,0.881608,True,False,tracking
+242,8.0667,held fist again,0.881608,True,False,tracking
+243,8.1,held fist again,0.881608,True,False,tracking
+244,8.1333,held fist again,0.881608,True,False,tracking
+245,8.1667,held fist again,0.881608,True,False,tracking
+246,8.2,held fist again,0.881608,True,False,tracking
+247,8.2333,held fist again,0.881608,True,False,tracking
+248,8.2667,held fist again,0.881608,True,False,tracking
+249,8.3,held fist again,0.881608,False,True,mute-toggle
+250,8.3333,held fist again,0.881608,False,False,tracking
+251,8.3667,held fist again,0.881608,False,False,tracking
+252,8.4,held fist again,0.881608,False,False,tracking
+253,8.4333,held fist again,0.881608,False,False,tracking
+254,8.4667,held fist again,0.881608,False,False,tracking
+255,8.5,held fist again,0.881608,False,False,tracking
+256,8.5333,held fist again,0.881608,False,False,tracking
+257,8.5667,held fist again,0.881608,False,False,tracking
+258,8.6,held fist again,0.881608,False,False,tracking
+259,8.6333,held fist again,0.881608,False,False,tracking
+260,8.6667,held fist again,0.881608,False,False,tracking
+261,8.7,held fist again,0.881608,False,False,tracking
+262,8.7333,held fist again,0.881608,False,False,tracking
+263,8.7667,held fist again,0.881608,False,False,tracking
+264,8.8,held fist again,0.881608,False,False,tracking
+265,8.8333,held fist again,0.881608,False,False,tracking
+266,8.8667,held fist again,0.881608,False,False,tracking
+267,8.9,held fist again,0.881608,False,False,tracking
+268,8.9333,held fist again,0.881608,False,False,tracking
+269,8.9667,held fist again,0.881608,False,False,tracking
+270,9.0,held fist again,0.881608,False,False,tracking
+271,9.0333,held fist again,0.881608,False,False,tracking
+272,9.0667,held fist again,0.881608,False,False,tracking
+273,9.1,held fist again,0.881608,False,False,tracking
+274,9.1333,held fist again,0.881608,False,False,tracking
+275,9.1667,held fist again,0.881608,False,False,tracking
+276,9.2,held fist again,0.881608,False,False,tracking
+277,9.2333,held fist again,0.881608,False,False,tracking
+278,9.2667,held fist again,0.881608,False,False,tracking
+279,9.3,held fist again,0.881608,False,False,tracking
+280,9.3333,held fist again,0.881608,False,False,tracking
+281,9.3667,held fist again,0.881608,False,False,tracking
+282,9.4,held fist again,0.881608,False,False,tracking
+283,9.4333,held fist again,0.881608,False,False,tracking
+284,9.4667,held fist again,0.881608,False,False,tracking
+285,9.5,held fist again,0.881608,False,False,tracking
+286,9.5333,held fist again,0.881608,False,False,tracking
+287,9.5667,held fist again,0.881608,False,False,tracking
+288,9.6,held fist again,0.881608,False,False,tracking
+289,9.6333,held fist again,0.881608,False,False,tracking
+290,9.6667,held fist again,0.881608,False,False,tracking
+291,9.7,held fist again,0.881608,False,False,tracking
+292,9.7333,held fist again,0.881608,False,False,tracking
+293,9.7667,held fist again,0.881608,False,False,tracking
+294,9.8,held fist again,0.881608,False,False,tracking
+295,9.8333,held fist again,0.881608,False,False,tracking
+296,9.8667,held fist again,0.881608,False,False,tracking
+297,9.9,held fist again,0.881608,False,False,tracking
+298,9.9333,held fist again,0.881608,False,False,tracking
+299,9.9667,held fist again,0.881608,False,False,tracking
+300,10.0,low pinch again,0.864941,False,True,tracking
+301,10.0333,low pinch again,0.848275,False,True,tracking
+302,10.0667,low pinch again,0.831608,False,True,tracking
+303,10.1,low pinch again,0.814941,False,True,tracking
+304,10.1333,low pinch again,0.798275,False,True,tracking
+305,10.1667,low pinch again,0.781608,False,True,tracking
+306,10.2,low pinch again,0.764941,False,True,tracking
+307,10.2333,low pinch again,0.748275,False,True,tracking
+308,10.2667,low pinch again,0.731608,False,True,tracking
+309,10.3,low pinch again,0.714941,False,True,tracking
+310,10.3333,low pinch again,0.698275,False,True,tracking
+311,10.3667,low pinch again,0.681608,False,True,tracking
+312,10.4,low pinch again,0.664941,False,True,tracking
+313,10.4333,low pinch again,0.648275,False,True,tracking
+314,10.4667,low pinch again,0.631608,False,True,tracking
+315,10.5,low pinch again,0.614941,False,True,tracking
+316,10.5333,low pinch again,0.598275,False,True,tracking
+317,10.5667,low pinch again,0.581608,False,True,tracking
+318,10.6,low pinch again,0.564941,False,True,tracking
+319,10.6333,low pinch again,0.548275,False,True,tracking
+320,10.6667,low pinch again,0.531608,False,True,tracking
+321,10.7,low pinch again,0.514941,False,True,tracking
+322,10.7333,low pinch again,0.498275,False,True,tracking
+323,10.7667,low pinch again,0.481608,False,True,tracking
+324,10.8,low pinch again,0.464941,False,True,tracking
+325,10.8333,low pinch again,0.448275,False,True,tracking
+326,10.8667,low pinch again,0.431608,False,True,tracking
+327,10.9,low pinch again,0.414941,False,True,tracking
+328,10.9333,low pinch again,0.398275,False,True,tracking
+329,10.9667,low pinch again,0.381608,False,True,tracking
+330,11.0,low pinch again,0.364941,False,True,tracking
+331,11.0333,low pinch again,0.348275,False,True,tracking
+332,11.0667,low pinch again,0.331608,False,True,tracking
+333,11.1,low pinch again,0.314941,False,True,tracking
+334,11.1333,low pinch again,0.298275,False,True,tracking
+335,11.1667,low pinch again,0.281608,False,True,tracking
+336,11.2,low pinch again,0.264941,False,True,tracking
+337,11.2333,low pinch again,0.248275,False,True,tracking
+338,11.2667,low pinch again,0.231608,False,True,tracking
+339,11.3,low pinch again,0.214941,False,True,tracking
+340,11.3333,low pinch again,0.198275,False,True,tracking
+341,11.3667,low pinch again,0.181608,False,True,tracking
+342,11.4,low pinch again,0.164941,False,True,tracking
+343,11.4333,low pinch again,0.148275,False,True,tracking
+344,11.4667,low pinch again,0.131608,False,True,tracking
+345,11.5,low pinch again,0.114941,False,True,tracking
+346,11.5333,low pinch again,0.098275,False,True,tracking
+347,11.5667,low pinch again,0.084385,False,True,tracking
+348,11.6,low pinch again,0.073264,False,True,tracking
+349,11.6333,low pinch again,0.064358,False,False,tracking
+350,11.6667,low pinch again,0.057227,False,True,tracking
+351,11.7,low pinch again,0.051517,False,False,tracking
+352,11.7333,low pinch again,0.046945,False,True,tracking
+353,11.7667,low pinch again,0.043284,False,False,tracking
+354,11.8,low pinch again,0.040352,False,False,tracking
+355,11.8333,low pinch again,0.038005,False,False,tracking
+356,11.8667,low pinch again,0.036125,False,True,tracking
+357,11.9,low pinch again,0.03462,False,False,tracking
+358,11.9333,low pinch again,0.033415,False,False,tracking
+359,11.9667,low pinch again,0.03245,False,False,tracking

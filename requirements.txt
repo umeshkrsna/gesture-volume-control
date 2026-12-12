@@ -1,8 +1,4 @@
-# Core
-opencv-python>=4.8.0
-mediapipe>=0.10.0
-numpy>=1.24.0
-
-# Windows volume control (optional — install only on Windows)
-# pycaw>=20181226
-# comtypes>=1.2.0
+# Camera path only. Core replay, calibration, and tests require no packages.
+opencv-python>=4.10,<5
+mediapipe>=0.10.31,<0.11
+pycaw>=20260921; sys_platform == 'win32'
