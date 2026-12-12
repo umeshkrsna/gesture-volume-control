@@ -1,39 +1,18 @@
-# Gesture-Based Volume Control System
+# Gesture-Based Volume Control
 
-Real-time hand gesture recognition that maps finger movements to system volume — no hardware, no touch required. Built with Python, OpenCV, and MediaPipe.
+A Python interaction prototype that maps webcam hand gestures to system volume using OpenCV and MediaPipe.
 
-## Demo
+## Controls
 
-| Gesture | Action |
-|---------|--------|
-| 👌 Pinch close | Volume down |
-| 🤏 Spread apart | Volume up |
-| ✊ Fist | Mute / Unmute toggle |
-| Q key | Quit |
+| Input | Behavior in the code |
+| --- | --- |
+| Thumb and index finger distance | Adjusts volume |
+| Closed fist | Toggles a muted state, with a frame-based cooldown |
+| Q key | Exits the program |
 
-## Performance
+The app uses hand-landmark detection, distance interpolation, an exponential moving average, and on-screen feedback.
 
-- **Input latency:** <80ms at 30fps
-- **Optimization:** Single-buffer capture, EMA smoothing, read-only RGB conversion
-- **Detection confidence:** 75% threshold (tunable)
-
-## How it works
-
-```
-Webcam frame
-    ↓
-MediaPipe Hands  →  21 hand landmarks (x, y, z)
-    ↓
-Thumb tip (4) + Index tip (8) distance
-    ↓
-np.interp(dist, [30, 220], [0.0, 1.0])   ← maps pixels to volume
-    ↓
-Exponential Moving Average smoother (α=0.25)
-    ↓
-Platform volume API  (macOS osascript / Windows pycaw / Linux amixer)
-```
-
-## Setup
+## Run
 
 ```bash
 git clone https://github.com/umeshkrsna/gesture-volume-control.git
@@ -42,47 +21,32 @@ pip install -r requirements.txt
 python gesture_volume.py
 ```
 
-**Windows only** — install pycaw for native volume control:
-```bash
-pip install pycaw comtypes
-```
+On Windows, the volume adapter uses `pycaw` and `comtypes`. The source also contains macOS `osascript` and Linux `amixer` adapters. Their presence in the code is not proof that every platform has been tested.
+
+The app needs a working webcam and permission to access it. It changes the device's output volume while running.
 
 ## Calibration
-
-If detection feels off (hand too close/far from camera):
 
 ```bash
 python calibrate.py
 ```
 
-Follow the on-screen instructions — pinch fully closed, spread fully open, press S to record readings. It outputs `DIST_MIN` and `DIST_MAX` values to paste into `gesture_volume.py`.
+Follow the on-screen instructions to collect the pinch and spread distances. The utility prints values to copy into the main script; it does not automatically update that script.
 
-## File structure
+## Source map
 
-```
-gesture-volume-control/
-├── gesture_volume.py   # main app — hand detection + volume mapping
-├── calibrate.py        # calibration utility
-├── requirements.txt
-└── README.md
-```
+| File | Purpose |
+| --- | --- |
+| [gesture_volume.py](gesture_volume.py) | Detection, volume adapters, smoothing, and feedback |
+| [calibrate.py](calibrate.py) | Input-range calibration |
+| [requirements.txt](requirements.txt) | Dependencies |
 
-## Tech stack
+## Performance and evaluation
 
-- **Python 3.9+**
-- **OpenCV** — webcam capture, frame rendering, UI overlay
-- **MediaPipe Hands** — 21-point hand landmark detection
-- **NumPy** — distance interpolation
-- **osascript / pycaw / amixer** — platform volume APIs
+The source displays FPS and a timing value while running. That timing is not a complete end-to-end input-to-audio latency benchmark.
 
-## Key classes
+The earlier claim of less than 80 ms at 30 FPS has not been substantiated by a reproducible benchmark in this repository. No cross-platform test report or user study is included. The 75% confidence setting is a detector parameter, not measured model accuracy.
 
-| Class | Purpose |
-|-------|---------|
-| `HandDetector` | Wraps MediaPipe, exposes landmark positions, fist detection |
-| `VolumeSmoother` | Exponential moving average — eliminates jitter |
-| `Overlay` | All CV2 drawing — volume bar, pinch line, HUD, mute banner |
+## Portfolio focus
 
-## Resume context
-
-Built as part of a computer vision exploration project to demonstrate real-time gesture recognition without specialized hardware. Optimized frame pipeline keeps latency under 80ms through single-buffer capture and efficient RGB conversion.
+This project can be presented as an interaction and computer-vision experiment: translating gestures into a control signal, reducing jitter, providing feedback, and calibrating the input range. A recorded demonstration and a documented test setup would strengthen the evidence.
